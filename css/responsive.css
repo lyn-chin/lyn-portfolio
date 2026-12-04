@@ -1,0 +1,188 @@
+/* ==========================================================================
+   RWD 響應式斷點設定（筆電 / 平板 / 手機）
+   ========================================================================== */
+
+@media (max-width: 1360px) {
+  .container {
+    padding-inline: 2.25rem;
+  }
+}
+
+@media (max-width: 1023px) {
+  .container {
+    padding-inline: 1.75rem;
+  }
+
+  .section {
+    padding-block: 4.5rem;
+  }
+
+  .hero-grid {
+    grid-template-columns: 1fr;
+    gap: 2.5rem;
+  }
+
+  .hero-meta-bar {
+    margin-bottom: 2.5rem;
+  }
+
+  .works-grid {
+    gap: 2.5rem 1.5rem;
+  }
+
+  .work-card[data-layout="wide-left"],
+  .work-card[data-layout="feature-right"],
+  .work-card[data-layout="cinema-left"] {
+    grid-column: span 7;
+    margin-top: 0;
+  }
+
+  .work-card[data-layout="tall-right"],
+  .work-card[data-layout="square-left"],
+  .work-card[data-layout="compact-right"] {
+    grid-column: span 5;
+    margin-top: 0;
+  }
+
+  .experiments-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .about-grid,
+  .contact-layout,
+  .case-two-col,
+  .case-outcome-layout {
+    grid-template-columns: 1fr;
+    gap: 2.5rem;
+  }
+
+  .case-process-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .experience-group {
+    grid-template-columns: 200px 1fr;
+    gap: 1.5rem;
+  }
+}
+
+@media (max-width: 767px) {
+  .header-inner {
+    gap: 0.5rem;
+  }
+
+  .header-actions {
+    gap: 0.5rem;
+  }
+
+  .lang-toggle {
+    padding-inline: 0.4rem;
+  }
+
+  .section {
+    padding-block: 3.5rem;
+  }
+
+  .main-nav {
+    display: none;
+  }
+
+  .mobile-menu-btn {
+    display: inline-flex;
+  }
+
+  .section-header {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 1.5rem;
+    margin-bottom: 2.5rem;
+  }
+
+  .section-heading-group {
+    flex-direction: column;
+    gap: 0.35rem;
+  }
+
+  .hero-section {
+    padding-top: 2rem;
+    padding-bottom: 3.5rem;
+  }
+
+  .hero-meta-bar {
+    flex-wrap: wrap;
+    gap: 0.5rem;
+    padding-bottom: 1.25rem;
+    margin-bottom: 2rem;
+  }
+
+  .hero-brand {
+    font-size: clamp(4.25rem, 22vw, 6.5rem);
+  }
+
+  .hero-geometric-rule {
+    margin-top: 1.5rem;
+  }
+
+  .works-grid,
+  .works-grid.is-filtered {
+    grid-template-columns: 1fr;
+    gap: 2.5rem;
+  }
+
+  .work-card,
+  .work-card[data-layout],
+  .works-grid.is-filtered .work-card {
+    grid-column: 1 / -1;
+    margin-top: 0;
+  }
+
+  .work-card-badge {
+    opacity: 1;
+    transform: none;
+  }
+
+  .experiments-grid {
+    grid-template-columns: 1fr;
+    gap: 1.5rem;
+  }
+
+  .skills-grid {
+    grid-template-columns: 1fr;
+    gap: 1.25rem;
+  }
+
+  .experience-group {
+    grid-template-columns: 1fr;
+    gap: 1rem;
+    padding-block: 1.75rem;
+  }
+
+  .experience-entry {
+    flex-direction: column;
+    gap: 0.35rem;
+  }
+
+  .footer-inner {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .case-process-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .case-pagination-inner {
+    grid-template-columns: 1fr;
+    gap: 1.5rem;
+    text-align: left;
+  }
+
+  .pagination-next {
+    text-align: left;
+    align-items: flex-start;
+  }
+
+  .pagination-center-link {
+    justify-self: start;
+  }
+}

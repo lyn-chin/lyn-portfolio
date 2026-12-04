@@ -1,0 +1,368 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description"
+        content="LYN. — Multidisciplinary creative portfolio exploring visual design, digital media, web experiences, and visual storytelling." />
+    <title>LYN. — Creative Portfolio</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+        href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=Noto+Sans+TC:wght@400;500;700&family=Space+Grotesk:wght@400;500;600;700&display=swap"
+        rel="stylesheet" />
+
+    <link rel="stylesheet" href="css/style.css" />
+    <link rel="stylesheet" href="css/responsive.css" />
+</head>
+
+<body class="page-home">
+    <a class="skip-link" href="#main-content" data-i18n="a11y.skipToContent">
+        Skip to main content
+    </a>
+
+    <!-- 頂部固定導覽列 -->
+    <header class="site-header" id="site-header">
+        <div class="container header-inner">
+            <a href="#home" class="brand-logo" aria-label="LYN. Home">
+                LYN.
+            </a>
+
+            <nav class="main-nav" aria-label="Primary Navigation">
+                <ul class="nav-list">
+                    <li><a href="#home" class="nav-link is-active" data-section="home" data-i18n="nav.home">HOME</a>
+                    </li>
+                    <li><a href="#works" class="nav-link" data-section="works" data-i18n="nav.works">WORKS</a></li>
+                    <li><a href="#about" class="nav-link" data-section="about" data-i18n="nav.about">ABOUT</a></li>
+                    <li><a href="#experience" class="nav-link" data-section="experience"
+                            data-i18n="nav.experience">EXPERIENCE</a></li>
+                    <li><a href="#contact" class="nav-link" data-section="contact" data-i18n="nav.contact">CONTACT</a>
+                    </li>
+                </ul>
+            </nav>
+
+            <div class="header-actions">
+                <button type="button" class="lang-toggle" id="lang-toggle"
+                    aria-label="Switch language between English and Traditional Chinese">
+                    <span class="lang-option" data-lang-label="en">EN</span>
+                    <span class="lang-divider" aria-hidden="true">/</span>
+                    <span class="lang-option" data-lang-label="zh-TW">中文</span>
+                </button>
+
+                <button type="button" class="mobile-menu-btn" id="mobile-menu-btn" aria-expanded="false"
+                    aria-controls="mobile-menu" aria-label="Toggle navigation menu">
+                    <span class="menu-btn-text" data-i18n="nav.menu">MENU</span>
+                    <span class="menu-icon" aria-hidden="true"></span>
+                </button>
+            </div>
+        </div>
+
+        <div class="mobile-menu" id="mobile-menu" hidden>
+            <nav aria-label="Mobile Navigation">
+                <ul class="mobile-nav-list">
+                    <li><a href="#home" class="mobile-nav-link" data-section="home" data-i18n="nav.home">HOME</a></li>
+                    <li><a href="#works" class="mobile-nav-link" data-section="works" data-i18n="nav.works">WORKS</a>
+                    </li>
+                    <li><a href="#about" class="mobile-nav-link" data-section="about" data-i18n="nav.about">ABOUT</a>
+                    </li>
+                    <li><a href="#experience" class="mobile-nav-link" data-section="experience"
+                            data-i18n="nav.experience">EXPERIENCE</a></li>
+                    <li><a href="#contact" class="mobile-nav-link" data-section="contact"
+                            data-i18n="nav.contact">CONTACT</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main id="main-content">
+        <!-- 1. Hero 區塊 -->
+        <section class="section hero-section" id="home" aria-labelledby="hero-brand">
+            <div class="container">
+                <div class="hero-meta-bar">
+                    <span class="mono-label" data-i18n="hero.metaLeft">PERSONAL CREATIVE PORTFOLIO</span>
+                    <span class="hero-star" aria-hidden="true">
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none">
+                            <path d="M12 1L14.6 9.4L23 12L14.6 14.6L12 23L9.4 14.6L1 12L9.4 9.4L12 1Z" fill="#ADD8E6" />
+                        </svg>
+                    </span>
+                    <span class="mono-label" data-i18n="hero.metaRight">MULTIDISCIPLINARY STUDIO</span>
+                </div>
+
+                <div class="hero-grid">
+                    <div class="hero-brand-col">
+                        <h1 class="hero-brand" id="hero-brand">LYN.</h1>
+                        <div class="hero-geometric-rule" aria-hidden="true">
+                            <span class="pixel-dot"></span>
+                            <span class="hairline"></span>
+                            <span class="outline-square"></span>
+                        </div>
+                    </div>
+
+                    <div class="hero-copy-col">
+                        <p class="hero-slogan" data-i18n="hero.slogan">
+                            A mind full of ideas. A world of possibilities.
+                        </p>
+                        <p class="hero-intro" data-i18n="hero.intro">
+                            Hi, I'm Lyn — a multidisciplinary creative exploring visual design, digital media,
+                            interactive experiences, and visual storytelling.
+                        </p>
+                        <div class="hero-cue">
+                            <a href="#works" class="inline-action-link">
+                                <span data-i18n="hero.cta">EXPLORE SELECTED WORKS</span>
+                                <span class="arrow-glyph" aria-hidden="true">&#8595;</span>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- STUDENT ID CARD -->
+        <section class="student-section" id="student">
+            <div class="container">
+
+                <div class="student-card-wrapper">
+                    <div class="student-card">
+
+                        <!-- School Header -->
+                        <div class="student-school">
+                            <h2>SHU</h2>
+
+                            <div class="student-school-name">
+                                <span>SHIH HSIN UNIVERSITY</span>
+                                <small data-i18n="student.schoolChinese">
+                                    世新大學
+                                </small>
+                            </div>
+                        </div>
+
+                        <!-- Main Content -->
+                        <div class="student-content">
+
+                            <!-- Left: Photo -->
+                            <div class="student-photo-column">
+
+                                <div class="student-photo">
+                                    <span>YOUR PHOTO</span>
+                                </div>
+
+                                <div class="student-role" data-i18n="student.role">
+                                    STUDENT
+                                </div>
+
+                            </div>
+
+                            <!-- Right: Information -->
+                            <div class="student-information">
+
+                                <div class="student-personal">
+                                    <h3 data-i18n="student.name">甄盈穎</h3>
+                                    <span>LYN</span>
+                                </div>
+
+                                <div class="student-details">
+
+                                    <div class="student-detail">
+                                        <span data-i18n="student.departmentLabel">
+                                            DEPARTMENT
+                                        </span>
+                                        <p data-i18n="student.department">
+                                            Information and Communications
+                                        </p>
+                                    </div>
+
+                                    <div class="student-detail">
+                                        <span data-i18n="student.graduationLabel">
+                                            EXPECTED GRADUATION
+                                        </span>
+                                        <p data-i18n="student.graduationDate">JUNE 2029</p>
+                                    </div>
+
+                                </div>
+
+                                <!-- Barcode -->
+                                <div class="student-barcode-area">
+                                    <div class="student-barcode"></div>
+                                    <span class="student-barcode-number">
+                                        12263907755
+                                    </span>
+                                </div>
+
+                            </div>
+
+                        </div>
+
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- 2. Selected Works 區塊 -->
+        <section class="section works-section" id="works">
+            <div class="container">
+
+                <div class="section-header">
+                    <div class="section-heading-group">
+                        <span class="mono-label section-index">01 /</span>
+
+                        <div>
+                            <h2 class="section-title" data-i18n="works.title">
+                                SELECTED WORKS
+                            </h2>
+
+                            <p class="section-subtitle" data-i18n="works.subtitle">
+                                A selection of projects across different creative mediums.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+
+                <div id="works-grid" class="works-grid"></div>
+
+            </div>
+        </section>
+
+        <!-- 3. More Experiments 區塊 -->
+        <section class="section experiments-section" id="experiments">
+            <div class="container">
+                <div class="coming-soon">
+
+                    <h2>
+                        <span data-i18n="experiments.title">More experiments,</span>
+                        <br>
+                        <span class="coming-soon-subtitle" data-i18n="experiments.subtitle">
+                            coming soon.
+                        </span>
+                    </h2>
+
+                    <p data-i18n="experiments.description">
+                        A little space for new ideas, side projects,
+                        and things I'm still exploring.
+                    </p>
+
+                    <span class="coming-soon-note" data-i18n="experiments.note">
+                        STILL CREATING · STAY TUNED
+                    </span>
+                </div>
+            </div>
+        </section>
+
+        <!-- 4. About 區塊 -->
+        <section class="section about-section" id="about" aria-labelledby="about-title">
+            <div class="container">
+                <div class="section-header">
+                    <div class="section-heading-group">
+                        <span class="mono-label section-index">02 /</span>
+                        <h2 class="section-title" id="about-title" data-i18n="about.title">A LITTLE ABOUT ME</h2>
+                    </div>
+                </div>
+
+                <div class="about-grid">
+                    <div class="about-lead-col">
+                        <h3 class="about-statement" data-i18n="about.statement">
+                            Curiosity is where everything begins.
+                        </h3>
+                        <div class="about-accent-mark" aria-hidden="true">
+                            <span class="soft-pink-block"></span>
+                            <span class="mono-label">[ MULTIDISCIPLINARY ]</span>
+                        </div>
+                    </div>
+
+                    <div class="about-body-col">
+                        <p class="body-paragraph" data-i18n="about.p1">
+                            I'm interested in the ways ideas become visual experiences. From designing graphics and
+                            building small interactive websites to producing videos and exploring storytelling, I enjoy
+                            experimenting with different creative mediums.
+                        </p>
+                        <p class="body-paragraph" data-i18n="about.p2">
+                            I believe creativity is not limited to a single discipline. I'm constantly learning, making,
+                            testing, and discovering new ways to communicate ideas.
+                        </p>
+
+                        <div class="about-subsection">
+                            <h4 class="mono-label subsection-label" data-i18n="about.interestsLabel">CREATIVE INTERESTS
+                            </h4>
+                            <ul class="interests-list" id="interests-list"></ul>
+                        </div>
+
+                        <div class="about-subsection">
+                            <h4 class="mono-label subsection-label" data-i18n="about.skillsLabel">TOOLS &amp; MEDIUMS
+                            </h4>
+                            <div class="skills-grid" id="skills-grid"></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 5. Experience & Achievements 區塊 -->
+        <section class="section experience-section" id="experience" aria-labelledby="experience-title">
+            <div class="container">
+                <div class="section-header">
+                    <div class="section-heading-group">
+                        <span class="mono-label section-index">03 /</span>
+                        <div>
+                            <h2 class="section-title" id="experience-title" data-i18n="experience.title">
+                                EXPERIENCE &amp; ACHIEVEMENTS
+                            </h2>
+                            <p class="section-subtitle" data-i18n="experience.note">
+                                Placeholder outline — structured for education, creative work, and activities.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="experience-list" id="experience-list"></div>
+            </div>
+        </section>
+
+        <!-- 6. Contact 區塊 -->
+        <section class="section contact-section" id="contact" aria-labelledby="contact-title">
+            <div class="container">
+                <div class="contact-layout">
+                    <div class="contact-intro-col">
+                        <span class="mono-label section-index">04 /</span>
+                        <h2 class="contact-title" id="contact-title" data-i18n="contact.title">LET'S CONNECT.</h2>
+                        <p class="contact-supporting" data-i18n="contact.supporting">
+                            Have a project, an idea, or just want to say hello?
+                        </p>
+                    </div>
+
+                    <div class="contact-links-col">
+                        <ul class="contact-list" id="contact-list"></ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- 7. Footer -->
+    <footer class="site-footer">
+        <div class="container footer-inner">
+            <div class="footer-left">
+                <span class="footer-brand">LYN.</span>
+                <span class="mono-label footer-copy" data-i18n="footer.copyright">&copy; 2026 LYN.</span>
+            </div>
+
+            <div class="footer-right">
+                <span class="footer-phrase" data-i18n="footer.phrase">Made with curiosity.</span>
+                <span class="footer-symbol" aria-hidden="true">
+                    <svg width="14" height="14" viewBox="0 0 24 24" fill="none">
+                        <path d="M12 2L14.2 9.8L22 12L14.2 14.2L12 22L9.8 14.2L2 12L9.8 9.8L12 2Z" stroke="#252525"
+                            stroke-width="1.5" />
+                    </svg>
+                </span>
+                <span class="footer-easter-egg-slot" data-easter-egg-slot aria-hidden="true"></span>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/language.js"></script>
+    <script src="js/projects.js"></script>
+    <script src="js/main.js"></script>
+</body>
+
+</html>
